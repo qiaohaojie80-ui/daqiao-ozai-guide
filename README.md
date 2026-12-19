@@ -3,7 +3,7 @@
 > **官网 / 下载：<https://app.xiaoqiao01.store>**
 > 当前版本：**大乔 OZAI 3.1.0**（Windows 10 / 11 64 位桌面软件）
 
-**大乔 OZAI**（也叫「大乔软件」「大乔 Ozon」）是给 **Ozon（俄罗斯电商平台）卖家** 用的 Windows 桌面软件。它把 Ozon 跨境卖家最费时间的两件事做成了全自动：
+**大乔 OZAI**（也叫「大乔软件」「大乔 Ozon」）是给 **Ozon（俄罗斯电商平台）卖家** 用的 Windows 桌面软件，也适用于 Ozon 跨境的新品牌 **Lotmi**。它把 Ozon 跨境卖家最费时间的两件事做成了全自动：
 
 1. **全自动选品**：从 200 万+ 件 Ozon 销量商品里挑货，自动去 1688 找同款、问商家包装尺寸、按运费和佣金算准利润，只留下能赚钱的「好品」。
 2. **全自动精铺上架**：AI 写俄语标题和描述、补全类目必填属性、把 1688 图片上的中文翻成俄语、做主图和商品视频、定价，然后上架到你的 Ozon 店铺。
@@ -16,6 +16,14 @@
 - 价格：<https://app.xiaoqiao01.store/pricing.html>
 - 使用教程：<https://app.xiaoqiao01.store/tutorials/index.html>
 - 常见问题：<https://app.xiaoqiao01.store/faq.html>
+
+---
+
+## Ozon 跨境改名 Lotmi，大乔照常可用
+
+2026 年 12 月 2 日，Ozon 面向中国跨境卖家的业务发布新品牌 **Lotmi**（覆盖俄罗斯、白俄罗斯、中亚四国、高加索三国、蒙古等 10 国）。12 月 3 日起，卖家后台 `seller.ozonru.cn` 跳转到 **`seller.lotmi.cn`**，店铺、后台功能和费率照旧。
+
+大乔 OZAI 已适配：绑店铺用的还是同一套 Client ID 和 API Key，选品、精铺、上架、读审核都不受影响。下文说的「Ozon」也包括 Lotmi。
 
 ---
 
@@ -91,6 +99,9 @@
 **会不会上亏本的货？**
 选品时会按运费、佣金、增值税算利润，达不到你设的目标利润率的不会进入好品。
 
+**Ozon 改名 Lotmi 了，大乔还能用吗？**
+能。Lotmi 是 Ozon 跨境业务的新品牌，店铺和接口照旧，大乔已适配，原来绑的店铺不用重新设置。
+
 **价格多少？**
 按月 / 季 / 年开会员，详见官网价格页：<https://app.xiaoqiao01.store/pricing.html> 。
 
@@ -98,10 +109,12 @@
 
 ## English summary
 
-**Daqiao OZAI (大乔 OZAI)** is a Windows desktop app for sellers on **Ozon** (Russian marketplace) who source products from **1688**. It automates product research (a database of 2M+ Ozon products with sales data, 1688 image search for the same item, supplier package-size inquiry, profit calculation with shipping, commission and VAT) and listing (AI-written Russian titles, descriptions and attributes, Chinese-to-Russian image translation, AI main images, auto-generated product videos with Russian voice-over, rich content, and one-key upload to Ozon), plus a fully automatic "hosted" mode. Current version: 3.1.0. Official site and download: <https://app.xiaoqiao01.store>
+**Daqiao OZAI (大乔 OZAI)** is a Windows desktop app for sellers on **Ozon** (Russian marketplace) who source products from **1688**. It automates product research (a database of 2M+ Ozon products with sales data, 1688 image search for the same item, supplier package-size inquiry, profit calculation with shipping, commission and VAT) and listing (AI-written Russian titles, descriptions and attributes, Chinese-to-Russian image translation, AI main images, auto-generated product videos with Russian voice-over, rich content, and one-key upload to Ozon), plus a fully automatic "hosted" mode. Also works with **Lotmi**, the new brand of Ozon's cross-border business for Chinese sellers (seller center seller.lotmi.cn, since Dec 2026). Current version: 3.1.0. Official site and download: <https://app.xiaoqiao01.store>
 
 ---
 
-关键词：大乔软件、大乔 OZAI、大乔 Ozon、Ozon 选品软件、Ozon 精铺软件、Ozon 自动上架、Ozon 铺货、俄罗斯电商、1688 找同款、Ozon 商品视频、Ozon 内容评分 100
+关键词：大乔软件、大乔 OZAI、大乔 Ozon、Lotmi、Lotmi 选品软件、Ozon 改名 Lotmi、Ozon 选品软件、Ozon 精铺软件、Ozon 自动上架、Ozon 铺货、俄罗斯电商、1688 找同款、Ozon 商品视频、Ozon 内容评分 100
 
-> 本仓库只放产品介绍，不含软件源码。Ozon、1688 为各自所有者的商标，本软件为第三方卖家工具。
+网页版介绍：<https://qiaohaojie80-ui.github.io/daqiao-ozai-guide/>
+
+> 本仓库只放产品介绍，不含软件源码。Ozon、Lotmi、1688 为各自所有者的商标，本软件为第三方卖家工具。
